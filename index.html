@@ -571,6 +571,79 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
   .bubbles,.fish,.gull{display:none}
 }
 </style>
+<style data-polish>
+/* phone first: a printed beach. words written in sand, waves that turn them into the past */
+:root{--pap:url(media/tx-paper.webp);--gr:url(media/grain.png);--out:cubic-bezier(.22,1,.36,1);--red2:#D91E18}
+/* repairs */
+.palm.tl{position:absolute;height:auto;margin:0}
+.itile,.home .itile,.spec .it .itile{display:grid!important;place-items:center}
+.home .itile svg,.spec .itile svg,.wcard .itile svg{display:block;margin:auto}
+.spec .it .tag{color:#fff;font-size:13px;line-height:1}.spec .it[style*="FF9A3C"] .tag{color:#2A1500}
+.spec .it[style*="FF5639"] .tag,.spec .it[style*="FF6F3A"] .tag{background:#C92D12}.spec .it[style*="36A4EE"] .tag,.spec .it[style*="2A8CDB"] .tag{background:#1767AE}
+.ws-note{display:block}
+.story p,.ex span,.qexp,.st-cap,.res span,.tleaf span,.spec .it span,.home span,.wcard span,.ev span,.ws-text p span,.grp li,.tap-hint,.qdone p,.lead{hyphens:manual;-webkit-hyphens:manual}
+.formula{color:var(--ink)}.formula i{color:var(--blue)}
+/* touch */
+.btn{transition:transform .2s var(--out),scale .18s var(--out)}.btn:active,.wcard:active,.verbs button:active,.tverb button:active,.qopt:active,.seg-toggle button:active{scale:.97}
+.btn.small{min-height:48px}
+.say{width:44px;height:44px;border-radius:12px}
+.verbs button,.tverb button,.seg-toggle button{min-height:46px;padding-inline:15px}
+.seg-toggle button{min-height:48px}
+.qopt{min-height:56px}
+.home span,.spec .it span,.tleaf span,.brand small{font-size:14px}
+:where(a,button,[tabindex]):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* printed texture */
+.hero{background:var(--pap) 0 0/256px,var(--sky1)}
+.bg-sky{background:var(--pap) 0 0/256px,#DFF1FC}
+.deep{--dw:#0C6FA6}
+.bpanel{background-image:var(--pap);background-size:256px}
+.story,.enemies .title,.wcard,.home:not(.no),.grp{background:var(--pap) 0 0/256px,#fff}
+.story{border-radius:20px}
+.ticker{background:var(--pap) 0 0/256px,var(--red2)}
+.chip-glass{background:#0B5FAE;border-color:transparent}
+/* sand writing */
+.sandw{position:absolute;left:20px;bottom:30px;z-index:2;font:400 64px/1 var(--hand);color:#C48F45;text-shadow:0 2px 0 rgba(255,246,220,.9),0 -1px 1px rgba(110,66,14,.75),1px 0 1px rgba(110,66,14,.35);rotate:-7deg;white-space:nowrap}
+.wet{position:absolute;left:0;right:0;top:112px;bottom:0;z-index:1;background:#B98847;opacity:0;pointer-events:none}
+.wash{position:absolute;left:-4%;width:108%;top:100px;height:200px;z-index:2;pointer-events:none;overflow:visible;clip-path:inset(12px 0 -30px 0)}
+.wash svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;transform:translateY(-190px)}
+.wash .w1{fill:#22A7DA}.wash .w2{fill:#7FD3F0}.wash .w3{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round}
+/* snapshots */
+.snap{margin:-74px 0 12px auto;width:150px;padding:8px 8px 26px;background:var(--pap) 0 0/200px,#fff;box-shadow:0 16px 22px -12px rgba(8,40,66,.55);rotate:5deg;position:relative}
+.snap::before{content:"";position:absolute;left:50%;top:-13px;width:76px;height:25px;margin-left:-38px;rotate:-3deg;background:var(--pap) 0 0/128px,rgba(255,208,77,.92);clip-path:polygon(0 0,3% 25%,0 50%,3% 75%,0 100%,100% 100%,97% 75%,100% 50%,97% 25%,100% 0)}
+.snap img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+#story .in{padding-top:92px}
+#story .hand{margin-top:-64px;padding-bottom:26px;max-width:46%}
+.story .pager{display:none}
+.snap.r{margin:-46px 0 6px auto;rotate:-4deg;width:148px}
+.snap.r+.hand{margin-top:-86px;padding-bottom:44px;max-width:48%}
+/* want cards: tinted photo instead of a line drawing */
+.wantcard{min-height:176px;isolation:isolate;background-image:var(--pap)!important;background-size:256px!important}
+.wantcard.t{background-color:#0B6C93}
+.wantcard>svg{display:none}
+.wph{position:absolute;right:0;top:0;height:100%;width:44%;object-fit:cover;z-index:0;mix-blend-mode:luminosity;filter:contrast(1.1) brightness(1.08);clip-path:polygon(12% 0,100% 0,100% 100%,4% 100%,10% 88%,0 74%,9% 61%,2% 47%,12% 33%,5% 18%)}
+.wantcard p{max-width:54%}
+@media (max-width:759px){
+  .slide{padding:52px 18px 56px}
+  .hero{min-height:0}.hero .in{padding:18px 18px 318px}
+  .hero-copy{margin-top:30px}.hero .lead{margin:14px 0 24px}
+  .hero .btn-wrap,.hero .btn{width:calc(100% - 6px)}.hero .btn{justify-content:center}
+  .hero .btn-ring{right:-8px;top:-26px}
+  .bigbuoy{width:112px;top:-14px;left:5%}
+  .wb1{left:auto;right:10%;top:8px}
+  .bpanel .btn.small,#uml .btn{min-width:48%}
+}
+@media (min-width:760px){
+  .sandw{font-size:112px;left:5%;bottom:26px}
+  .snap{width:200px;margin-top:-110px}.snap.r{width:180px;margin-top:-40px}
+  #story .in{padding-top:70px}#story .hand{margin-top:-104px;padding-bottom:64px}
+  .snap.r+.hand{margin-top:-120px;padding-bottom:74px}
+  .wantcard{min-height:220px}
+  .bigbuoy{left:42%}
+}
+@media (max-width:759px){.snap.r+.hand{margin-top:-92px;padding-bottom:50px}.wantcard p{font-size:16px;max-width:53%}}
+.hero{padding:0}
+@media (max-width:759px){.sandw{bottom:52px}.brand small{font-size:13px}.hero .in{padding-bottom:312px}}
+</style>
 </head>
 <body>
 
@@ -712,6 +785,7 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
   <div class="palm tl" data-palm="2"></div>
   <div class="in">
     <article class="story rv">
+      <figure class="snap" aria-hidden="true"><img src="media/ph-book.webp" width="420" height="420" alt="" loading="lazy" decoding="async"></figure>
       <span class="pager">1 / 1</span>
       <span class="hand">Короче, история</span>
       <p>У меня была книжка. Гарри Поттер. На немецком. Взял на блошином рынке за два евро.</p>
@@ -809,13 +883,13 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
   <div class="in">
     <div class="head center rv"><h2 class="disp h-l t-sand center">Тема нужна, <br>если ты хочешь:</h2></div>
     <div class="want">
-      <div class="wantcard o rv"><span class="sunny"></span><p>Читать немецкие книги без словаря на каждой строчке</p>
+      <div class="wantcard o rv"><img class="wph" src="media/w-buch.webp" width="420" height="420" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="sunny"></span><p>Читать немецкие книги без словаря на каждой строчке</p>
         <svg viewBox="0 0 160 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30c20-10 42-10 66 4 24-14 46-14 66-4v76c-20-10-42-10-66 4-24-14-46-14-66-4z" fill="rgba(255,255,255,.18)"/><path d="M80 34v76M30 50c12-4 24-4 36 2M30 66c12-4 24-4 36 2M94 52c12-6 24-6 36-2M94 68c12-6 24-6 36-2"/></svg></div>
-      <div class="wantcard t rv"><span class="sunny"></span><p>Понимать новости: Tagesschau, Spiegel, местную газету</p>
+      <div class="wantcard t rv"><img class="wph" src="media/w-news.webp" width="420" height="420" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="sunny"></span><p>Понимать новости: Tagesschau, Spiegel, местную газету</p>
         <svg viewBox="0 0 160 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="14" width="104" height="96" rx="8" fill="rgba(255,255,255,.18)"/><path d="M120 34h20v64a12 12 0 0 1-12 12M32 34h72M32 54h34M32 72h34M32 90h72"/><rect x="76" y="50" width="28" height="26" rx="3"/></svg></div>
-      <div class="wantcard t rv"><span class="sunny"></span><p>Сдать письменную часть Goethe, telc или DTZ</p>
+      <div class="wantcard t rv"><img class="wph" src="media/w-exam.webp" width="420" height="420" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="sunny"></span><p>Сдать письменную часть Goethe, telc или DTZ</p>
         <svg viewBox="0 0 160 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="8" width="84" height="106" rx="8" fill="rgba(255,255,255,.18)"/><path d="M42 32h52M42 50h52M42 68h30"/><path d="M104 104l40-40 10 10-40 40-14 4z"/><path d="M50 92l8 8 16-18"/></svg></div>
-      <div class="wantcard o rv"><span class="sunny"></span><p>Читать сказки вслух. “Es war einmal…”, и дальше без пауз</p>
+      <div class="wantcard o rv"><img class="wph" src="media/w-maerchen.webp" width="420" height="420" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="sunny"></span><p>Читать сказки вслух. “Es war einmal…”, и дальше без пауз</p>
         <svg viewBox="0 0 160 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 112V58l14-10 14 10v54M80 112V40l16-16 16 16v72M130 112V64l10-8 10 8v48M18 112h140" fill="rgba(255,255,255,.18)"/><path d="M92 70h8v14h-8z"/><path d="M128 18a14 14 0 1 0 14 18 11 11 0 0 1-14-18z" fill="#fff"/></svg></div>
     </div>
   </div>
@@ -924,7 +998,7 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
                 <g class="tile t6"><rect x="256" y="186" width="70" height="38" rx="10" fill="#FFD04D"/><text x="291" y="213" fill="#0D3453">-(e)n</text></g>
               </g>
               <path class="arc" d="M132 65 C 180 90, 180 190, 132 205"/>
-              <path class="arc" d="M252 65 C 204 90, 204 190, 252 205"/>
+              <path class="arc" d="M212 74 C 188 104, 188 176, 212 206"/>
               <g class="alb" font-family="Manrope, sans-serif" font-weight="800" font-size="16" fill="#FFD04D" text-anchor="middle"><text x="192" y="244">одно и то же</text></g>
             </svg>
           </div>
@@ -1141,6 +1215,7 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
           </div>
         </div>
         <div class="story pad-top" style="max-width:none">
+          <figure class="snap r" aria-hidden="true"><img src="media/ph-baecker.webp" width="420" height="336" alt="" loading="lazy" decoding="async"></figure>
           <span class="hand">Как книжка</span>
           <p>Мой друг переехал из Гамбурга в Мюнхен.</p>
           <p>Приходит в пекарню. Рассказывает, <span class="de">gestern ging ich…</span></p>
@@ -1188,7 +1263,7 @@ h1,h2,h3,.disp,.ttl,.hand,.qq,.tleaf b,.grp .pt,.wcard b,.home b,.spec .it b{tex
 
 
 </main>
-<footer><img src="media/logo.png" alt="">Stellas Deutsch · немецкий без занудства · <a href="https://t.me/stellas_d" target="_blank" rel="noopener">канал в Telegram</a></footer>
+<footer><img src="media/logo.png" alt="">Stellas Deutsch · немецкий без занудства · <a data-ru-only href="https://t.me/stellas_d" target="_blank" rel="noopener">канал в Telegram</a></footer>
 
 
 
@@ -1475,5 +1550,44 @@ if(!io||RM)document.querySelectorAll('.res').forEach(r=>r.classList.add('drawn')
 </script>
 <script type="module" src="anim.js"></script>
 
+<script data-polish>
+(function(){
+  function go(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var G=window.gsap, ST=window.ScrollTrigger, calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var gr=$('.ground'), V=[['gehen','ging'],['sein','war'],['sehen','sah'],['haben','hatte'],['lernen','lernte'],['kommen','kam']];
+  /* the whole lesson in one loop: a verb in the sand, a wave, the same verb in the past */
+  if(gr){
+    var w=document.createElement('b'); w.className='sandw'; w.lang='de'; w.textContent='ging'; gr.appendChild(w);
+    if(G&&ST&&!calm){
+      var wet=document.createElement('i'); wet.className='wet'; gr.insertBefore(wet,w);
+      var ws=document.createElement('div'); ws.className='wash';
+      ws.innerHTML='<svg viewBox="0 0 400 200" preserveAspectRatio="none"><path class="w2" d="M0 -20H400V168Q372 190 342 174T282 176T222 172T160 180T100 170T42 178T0 170Z"/><path class="w1" d="M0 -20H400V148Q372 170 342 154T282 156T222 152T160 160T100 150T42 158T0 150Z"/><path class="w3" vector-effect="non-scaling-stroke" d="M0 170Q18 186 42 178T100 170T160 180T222 172T282 176T342 174T400 168"/></svg>';
+      gr.appendChild(ws);
+      var sv=$('svg',ws), tl=G.timeline({repeat:-1,delay:1.4,paused:true}); G.set(sv,{y:-190}); w.textContent=V[0][0];
+      V.forEach(function(p,i){
+        var nx=V[(i+1)%V.length];
+        [[p[1],2.1],[nx[0],1.5]].forEach(function(s){
+          tl.to(sv,{y:2,duration:1.05,ease:'power2.out'},'+='+(s===undefined?0:.9))
+            .set(wet,{opacity:.55}).to(w,{opacity:0,duration:.18},'<-.25').call(function(){w.textContent=s[0]})
+            .to(sv,{y:-190,duration:1.5,ease:'power1.inOut'},'+=.12')
+            .fromTo(w,{opacity:0,scale:.97},{opacity:1,scale:1,duration:.5,ease:'power2.out'},'<.45')
+            .to(wet,{opacity:0,duration:1.6,ease:'power1.in'},'<.2').to({},{duration:s[1]-1.2>0?s[1]-1.2:.1});
+        });
+      });
+      ST.create({trigger:gr,start:'top bottom',end:'bottom top',onToggle:function(s){s.isActive?tl.play():tl.pause()}});
+      if(gr.getBoundingClientRect().top<innerHeight) tl.play();
+    }
+  }
+  if(!G||!ST||calm) return;
+  /* snapshots drop on the tape and swing, card photos drift behind the torn edge */
+  $$('.snap').forEach(function(s,i){ G.fromTo(s,{y:-60,rotation:i?14:-16,opacity:0,transformOrigin:'50% 0%'},{y:0,rotation:0,opacity:1,duration:1.3,ease:'elastic.out(1,.5)',scrollTrigger:{trigger:s,start:'top 84%',once:true}}) });
+  $$('.wph').forEach(function(m){ G.fromTo(m,{objectPosition:'50% 0%',scale:1.12,transformOrigin:'100% 50%'},{objectPosition:'50% 100%',scale:1,ease:'none',scrollTrigger:{trigger:m.parentNode,start:'top bottom',end:'bottom top',scrub:true}}) });
+  /* scale from book to kitchen: tags are stamped one after another */
+  var sp=$('#spec'); if(sp) G.from($$('.tag',sp),{scale:2,rotation:-14,opacity:0,duration:.4,ease:'power3.in',stagger:.14,scrollTrigger:{trigger:sp,start:'top 60%',once:true}});
+  }
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();
+</script>
 </body>
 </html>
